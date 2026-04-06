@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CitrusSMP Bug Report</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b0f1a;
+    color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 10px;
+    padding: 25px;
+    width: 380px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 12px;
+    opacity: 0.6;
+    margin-bottom: 20px;
+}
+
+input, textarea, select {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    background: #111827;
+    border: 1px solid #374151;
+    color: white;
+    border-radius: 6px;
+}
+
+textarea {
+    resize: none;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #3b82f6;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+.footer {
+    text-align: center;
+    font-size: 11px;
+    opacity: 0.5;
+    margin-top: 15px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>CitrusSMP</h1>
+    <div class="subtitle">Bug Report</div>
+
+    <!-- Formspree integration -->
+    <form action="https://formspree.io/f/xykbllrk" method="POST">
+        <input type="text" name="username" placeholder="Minecraft Username" required>
+
+        <select name="type">
+            <option value="bug">Bug</option>
+            <option value="exploit">Exploit</option>
+            <option value="visual">Visual Glitch</option>
+        </select>
+
+        <textarea name="description" placeholder="What happened?" rows="4" required></textarea>
+
+        <textarea name="steps" placeholder="How do we reproduce it?" rows="3"></textarea>
+
+        <button type="submit">Submit Report</button>
+    </form>
+
+    <div class="footer">
+        CitrusSMP Server
+    </div>
+</div>
+
+</body>
+</html>
